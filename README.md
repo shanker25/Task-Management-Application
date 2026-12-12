@@ -11,6 +11,14 @@ TaskFlow is a full-stack task management web application built as a software eng
 - **Filtering & Sorting**: Search by keyword, filter by status or priority, click summary cards to filter by status, and sort by newest, oldest, due date, priority, or last updated.
 - **Responsive UI**: Designed for desktop and mobile viewports with accessible keyboard/modal interactions and inline delete confirmation.
 
+## Screenshots
+
+### Sign In
+![TaskFlow Sign In Page](docs/screenshots/login.png)
+
+### Tasks Dashboard
+![TaskFlow Tasks Dashboard](docs/screenshots/tasks-dashboard.png)
+
 ## Tech Stack
 
 - **Frontend**: React 18, TypeScript, Vite, React Router
@@ -25,6 +33,10 @@ TaskFlow is a full-stack task management web application built as a software eng
 ├── .env.example
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/
+│       ├── login.png
+│       └── tasks-dashboard.png
 ├── backend/
 │   ├── package.json
 │   └── src/
